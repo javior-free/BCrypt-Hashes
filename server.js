@@ -24,6 +24,9 @@ const someOtherPlaintextPassword = 'pass123';
 
 
 
+app.get('/', (req, res) => {
+  res.send('Hello World');
+});
 
 
 
